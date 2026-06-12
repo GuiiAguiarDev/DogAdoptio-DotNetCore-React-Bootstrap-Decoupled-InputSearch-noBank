@@ -1,0 +1,25 @@
+.boxHomeImgAndText{
+    margin-top: 10px;
+    max-width: 100%;
+    height: 540px;
+    position: relative;
+}
+
+.boxTextImg{
+   
+     position: absolute;
+}
+
+.home-image{
+  
+    width: 100%;
+    height: 540px;
+    /*imagem se enquadrar na caixa que a gente definir a imagem pode ter 
+    tamanho superior a caixa e a caixa inferior, porem com object-fit a imagem
+     se enquadra no tamanho da caixa*/
+    object-fit: cover;
+    /*Mover a imagem dentro da caixa e deixar onde vc quer*/
+    object-position: 0% 35%;
+   
+   
+}

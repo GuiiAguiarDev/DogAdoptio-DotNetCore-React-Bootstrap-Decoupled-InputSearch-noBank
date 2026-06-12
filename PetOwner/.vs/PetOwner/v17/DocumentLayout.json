@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\PetOwner\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80C11A16-E1D2-404A-B7AB-80429B1627C9}|Application\\Application.csproj|c:\\users\\guilherme aguiar\\desktop\\projetos subir depois git\\dogadoption\\petowner\\application\\services\\petownerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80C11A16-E1D2-404A-B7AB-80429B1627C9}|Application\\Application.csproj|solutionrelative:application\\services\\petownerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C810D5F2-075F-4146-B2B7-A32025456B67}|Infrastructuree\\Infrastructure.csproj|c:\\users\\guilherme aguiar\\desktop\\projetos subir depois git\\dogadoption\\petowner\\infrastructuree\\http\\dogclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C810D5F2-075F-4146-B2B7-A32025456B67}|Infrastructuree\\Infrastructure.csproj|solutionrelative:infrastructuree\\http\\dogclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7002D1C-31C2-441B-A7C0-9EC2F4A91B87}|Domain\\Domain.csproj|c:\\users\\guilherme aguiar\\desktop\\projetos subir depois git\\dogadoption\\petowner\\domain\\entities\\petowner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7002D1C-31C2-441B-A7C0-9EC2F4A91B87}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\petowner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F237BEA1-6EBA-4F15-9B8D-F1AE4C3F8835}|WebApplication1\\WebApplication1.csproj|c:\\users\\guilherme aguiar\\desktop\\projetos subir depois git\\dogadoption\\petowner\\webapplication1\\controllers\\petownercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F237BEA1-6EBA-4F15-9B8D-F1AE4C3F8835}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\petownercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80C11A16-E1D2-404A-B7AB-80429B1627C9}|Application\\Application.csproj|c:\\users\\guilherme aguiar\\desktop\\projetos subir depois git\\dogadoption\\petowner\\application\\dtos\\petownerdogdtoresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80C11A16-E1D2-404A-B7AB-80429B1627C9}|Application\\Application.csproj|solutionrelative:application\\dtos\\petownerdogdtoresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DogClient.cs",
+              "DocumentMoniker": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\PetOwner\\Infrastructuree\\Http\\DogClient.cs",
+              "RelativeDocumentMoniker": "Infrastructuree\\Http\\DogClient.cs",
+              "ToolTip": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\PetOwner\\Infrastructuree\\Http\\DogClient.cs",
+              "RelativeToolTip": "Infrastructuree\\Http\\DogClient.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T19:35:32.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PetOwner.cs",
+              "DocumentMoniker": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\PetOwner\\Domain\\Entities\\PetOwner.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\PetOwner.cs",
+              "ToolTip": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\PetOwner\\Domain\\Entities\\PetOwner.cs",
+              "RelativeToolTip": "Domain\\Entities\\PetOwner.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwBcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T19:21:30.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PetOwnerController.cs",
+              "DocumentMoniker": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\PetOwner\\WebApplication1\\Controllers\\PetOwnerController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\PetOwnerController.cs",
+              "ToolTip": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\PetOwner\\WebApplication1\\Controllers\\PetOwnerController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\PetOwnerController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAIA4wEAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T14:20:39.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PetOwnerService.cs",
+              "DocumentMoniker": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\PetOwner\\Application\\Services\\PetOwnerService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\PetOwnerService.cs",
+              "ToolTip": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\PetOwner\\Application\\Services\\PetOwnerService.cs",
+              "RelativeToolTip": "Application\\Services\\PetOwnerService.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAYwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T14:12:29.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PetOwnerDogDtoResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\PetOwner\\Application\\Dtos\\PetOwnerDogDtoResponse.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\PetOwnerDogDtoResponse.cs",
+              "ToolTip": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\PetOwner\\Application\\Dtos\\PetOwnerDogDtoResponse.cs",
+              "RelativeToolTip": "Application\\Dtos\\PetOwnerDogDtoResponse.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T14:02:00.071Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

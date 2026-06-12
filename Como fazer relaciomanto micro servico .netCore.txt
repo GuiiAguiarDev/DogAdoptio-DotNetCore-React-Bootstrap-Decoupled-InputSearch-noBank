@@ -1,0 +1,175 @@
+Fazer relacionamento correto. Lembrando os Nome que estão abaixo nos codigos de exemplo mudar para o projeto que está fazendo, exemplo se abaixo tiver League or
+Department mudar para Dog por exemplo.
+
+Vamos ter 2 micro Serviços, sendo eles petOwner (Tutor) e Dog (Cachorro).
+
+Sempre temos que ver, qual o dependende e o independente.
+Nesse exemplo o petOwner é o dependente, porque o nosso sistema, é um sistema de adoção de cachorros, se não tiver o cachorro cadastrado
+antes, não conseguimos cadastrar o tutor, como é um sistema de adoção temos que cadastrar primeiro os cachorros, temos que ter eles no sistema, já que são
+independentes, pois para cadastrar cachorro não precisa de ninguem, só depende dele. Então sempre fazer essa verificação e ver quem depende de quem.
+
+Depois de fazer essa verificação, vamos fazer as configurações nos dois microserviços, porém mais no dependente sempre.
+
+___________________________________________________________________________________________________________________________________________________
+
+1 - Criar o  atributo Id do micro serviço independente no micro serviço dependente, nesse exemplo o dependente é o petOwner (Tutor), então na entity(model) petOwner 
+vamos criar o atributo Id, ficando igual abaixo, com nome de DogId, lembrando que temos que passar ele no construtor tambem:
+ 
+  public Guid Id { get; private set; }
+
+  public required String Name { get; set; }
+
+  public required int Age { get; set; }
+
+  public required String Cpf { get; set; }
+
+  public DateTime BirthDate { get; set; }
+
+  public required Double Salary {get;set;}
+
+  public Guid DogId { get; set; }
+
+___________________________________________________________________________________________________________________________________________________
+
+
+2 - Se a gente criar DTOs, temos que passar lá tbm Dog, na verdade tudo que passamos na entity, model igual está acima vamos passar na DTO também.
+
+___________________________________________________________________________________________________________________________________________________
+
+3 - No micro serviço da Dependente que é petOwner(Tutor), vamos criar dentro da pasta Interfaces, uma interface com nome da independente, nesse exemplo ficando assim
+IDogClient or IDog e dentro vamos criar um metodo com nome de exists para ver se existe evitando de salvar nulo e fazer o relacionamento corretamente entre os
+micro serviços, ficando assim:
+
+Task<bool> DogExistsGuid (Guid dogId);
+
+___________________________________________________________________________________________________________________________________________________
+
+4 - No micro serviço dependente vamos criar a pasta Http e dentro criar a classe com nome do microServiço independete no caso Dog, ficando com nome de DogClient.
+Dentro na frente do nome da classe principal vamos color dois pontos : e na frente chamar a interface que criamos do micro serviço independente que é o dog
+então ficando : IdogClient or Idog e assim automaticamente ele vai ficar vermelho e apertando emcima com botão direito vamos aperta na opção para
+inclementar automaticamente os metodos que vao vim lá da interface, eae o codigo vai ficar igual abaixo:
+
+private readonly HttpClient _httpClient;
+
+public DogClient(HttpClient httpClient)
+{
+    _httpClient = httpClient;
+}
+
+public async Task<bool> DogExists(Guid DogId)
+{
+    //lembrando, essa linha de codigo ($"api/dog/{DogId}"); pegamos esses dados
+    no outro microServiço que estamos se comunicando na controller dele oude fica [Route("ap/")] e etc no caso no micro serviço do independente que é o dog
+    no caso /dog/ é porque no micro servico independente que é do Dog lá na pasta Controller o nome da classe é DogController então por isso colocamos dog
+    se fosse PerfumController seria /perfum/ e assim vai, já o /{DogId} é o paramentro do metodo que criamos e o api/ vem lá da controller tambem do micro serviço
+    da independente.
+    var response = await _httpClient.GetAsync($"api/dog/{DogId}");
+    return response.IsSuccessStatusCode;
+}
+
+___________________________________________________________________________________________________________________________________________________
+
+
+5- Vamos na pasta das services na classse da service do micro serviço dependente que é o PetOwner(Tutor) e vamos passar a interface do micro serviço independente
+que é o dog que aqui no nosso exemplo tem o nome de IDogClient or IDog e vamos inclementar o metodo save ficando assim o código: 
+
+ private readonly IDepartmentClient _departmentClient;
+
+        public EmployeeService(IEmployee repository, IDepartmentClient _departmentClient)
+        {
+            _repository = repository;
+            _departmentClient = _departmentClient;
+        }
+
+
+ public async Task Save(Heroe heroe)
+   {
+       var leagueExists = await _repositoryLeague.LeaguesExists(heroe.LeagueId);
+       if (!leagueExists)
+       {
+           throw new Exception("League don't exists");
+       }
+       await _repository.Save(heroe);
+   }
+
+___________________________________________________________________________________________________________________________________________________
+
+6 - Vamos no micro serviço independente que é o Dog, lá vamos na pasta Controllers e na classe controller temos que ter o metodo com end point e com nome de
+FindById ficando igual abaixo, ne não vai funcionar: 
+
+ [HttpGet("{id}")]
+ public async Task <IActionResult>FindById(Guid id)
+ {
+     var l = await _service.FindById(id);
+
+     if (l == null) return NotFound();
+
+     return Ok(l);
+ }
+
+___________________________________________________________________________________________________________________________________________________
+
+7-Observação importante nos endPoints fazer sem /{id} e no http deixar sem o / depois do api ficando assim api e não /api.
+
+___________________________________________________________________________________________________________________________________________________
+
+8 - Eae por fim vamos no nosso program.cs do dependente que é tutorOwner(tutor) temos que inserir algumas informações para funcionar, ficando igual abaixo: 
+
+using Application.Interfaces;
+using Application.Services;
+using Domain.Entities;
+using Infrastructure.Data;
+using Infrastructure.Http;
+using Infrastructure.Repositories;
+using Microsoft.EntityFrameworkCore;
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Add services to the container.
+
+builder.Services.AddControllers();
+// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+/*Para rodar api*/
+builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite("Data Source=app.db"));
+builder.Services.AddScoped<IHeroe, Repository>();
+builder.Services.AddScoped<Service>();
+/*Para rodar api*/
+
+
+//Comunicação dos micro serviços HttClient
+builder.Services.AddHttpClient<ILeague, LeagueClient>(Client =>
+{
+    Client.BaseAddress = new Uri("https://localhost:7139/");
+});
+builder.Services.AddScoped<Service>();
+
+
+var app = builder.Build();
+
+//Criar banco de dados
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+    db.Database.EnsureCreated();
+}
+
+
+// Configure the HTTP request pipeline.
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+app.UseHttpsRedirection();
+
+app.UseAuthorization();
+
+app.MapControllers();
+
+
+
+app.Run();

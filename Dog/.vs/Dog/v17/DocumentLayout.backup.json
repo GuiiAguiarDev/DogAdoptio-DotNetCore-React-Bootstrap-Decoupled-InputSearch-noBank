@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B24BB3-EB49-4823-AACF-ADF5A78DBABF}|Application\\Application.csproj|c:\\users\\guilherme aguiar\\desktop\\projetos subir depois git\\dogadoption\\dog\\application\\services\\dogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B24BB3-EB49-4823-AACF-ADF5A78DBABF}|Application\\Application.csproj|solutionrelative:application\\services\\dogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A090A4D-3F33-4DE4-88E9-7B2DCF2CAD78}|Dog\\WebApplication.csproj|c:\\users\\guilherme aguiar\\desktop\\projetos subir depois git\\dogadoption\\dog\\dog\\controllers\\dogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A090A4D-3F33-4DE4-88E9-7B2DCF2CAD78}|Dog\\WebApplication.csproj|solutionrelative:dog\\controllers\\dogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B24BB3-EB49-4823-AACF-ADF5A78DBABF}|Application\\Application.csproj|c:\\users\\guilherme aguiar\\desktop\\projetos subir depois git\\dogadoption\\dog\\application\\entities\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B24BB3-EB49-4823-AACF-ADF5A78DBABF}|Application\\Application.csproj|solutionrelative:application\\entities\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A090A4D-3F33-4DE4-88E9-7B2DCF2CAD78}|Dog\\WebApplication.csproj|c:\\users\\guilherme aguiar\\desktop\\projetos subir depois git\\dogadoption\\dog\\dog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A090A4D-3F33-4DE4-88E9-7B2DCF2CAD78}|Dog\\WebApplication.csproj|solutionrelative:dog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B24BB3-EB49-4823-AACF-ADF5A78DBABF}|Application\\Application.csproj|c:\\users\\guilherme aguiar\\desktop\\projetos subir depois git\\dogadoption\\dog\\application\\interfaces\\idog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B24BB3-EB49-4823-AACF-ADF5A78DBABF}|Application\\Application.csproj|solutionrelative:application\\interfaces\\idog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA24D86-2A8C-4634-AA58-99FE466B4D3F}|Infrastructure\\Infrastructure.csproj|c:\\users\\guilherme aguiar\\desktop\\projetos subir depois git\\dogadoption\\dog\\infrastructure\\repositories\\dogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA24D86-2A8C-4634-AA58-99FE466B4D3F}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\dogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Dog\\Program.cs",
+              "RelativeDocumentMoniker": "Dog\\Program.cs",
+              "ToolTip": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Dog\\Program.cs",
+              "RelativeToolTip": "Dog\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T13:40:33.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Infrastructure\\Repositories\\DogRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\DogRepository.cs",
+              "ToolTip": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Infrastructure\\Repositories\\DogRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\DogRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAswCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:27:11.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DogController.cs",
+              "DocumentMoniker": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Dog\\Controllers\\DogController.cs",
+              "RelativeDocumentMoniker": "Dog\\Controllers\\DogController.cs",
+              "ToolTip": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Dog\\Controllers\\DogController.cs",
+              "RelativeToolTip": "Dog\\Controllers\\DogController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwDkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:26:25.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDog.cs",
+              "DocumentMoniker": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Application\\Interfaces\\IDog.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IDog.cs",
+              "ToolTip": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Application\\Interfaces\\IDog.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IDog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:26:16.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Application\\Entities\\Dog.cs",
+              "RelativeDocumentMoniker": "Application\\Entities\\Dog.cs",
+              "ToolTip": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Application\\Entities\\Dog.cs",
+              "RelativeToolTip": "Application\\Entities\\Dog.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:24:07.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DogService.cs",
+              "DocumentMoniker": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Application\\Services\\DogService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\DogService.cs",
+              "ToolTip": "C:\\Users\\Guilherme Aguiar\\Desktop\\Projetos subir depois git\\DogAdoption\\Dog\\Application\\Services\\DogService.cs",
+              "RelativeToolTip": "Application\\Services\\DogService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwDMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:23:25.09Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
