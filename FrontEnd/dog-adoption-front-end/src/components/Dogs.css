@@ -95,3 +95,25 @@ border-top-right-radius: 28px;
     font-size: 15px;
     padding: 3px;
 }
+
+
+
+.inputSearch{
+    border: solid rgb(235, 231, 231) 2px;
+    height: 40px;
+    border-radius: 5px;
+    outline: none;
+}
+
+
+/*Remove o focus do input quando eu aperto ele coloca borda em tudo e quando clicava fora ele tbm 
+deixava com borda*/
+.inputSearch:focus{
+ 
+    outline: none;
+}
+
+
+
+
+

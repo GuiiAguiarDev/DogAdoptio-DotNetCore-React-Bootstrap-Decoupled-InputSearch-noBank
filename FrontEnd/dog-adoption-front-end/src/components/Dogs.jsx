@@ -13,9 +13,11 @@ import Footer from './Footer'
 
 const Dogs = () => {
 
+
     //Buscar os cachorros no site
     const [search, setSearch] = useState("");
     const [searchDog, setSearchDog] = useState("");
+
 
     //Criando Array para busca dos Cachorros
     //Como nao estamos usando banco de dados, temos que fazer array
@@ -116,12 +118,59 @@ const Dogs = () => {
       setSearchDog(search);
     }
 
+  
     //Quando clicar filtrar e trazer só o que eu quero, no caso o nome que eu escrevi (pela raça)
     const filterDogs = searchDog === "" ? dogs : dogs.filter(dog => dog.breed.toLowerCase().includes(searchDog.toLowerCase()));
  
 
 
 
+/*--------------------------------------------------------------------- */
+  //Vamos criar um variavel para fazer um if com nosso Css, pois quando eu fizer a busca
+  //caso venha um resultado só ou dois ou três eu nao quero que mostre o resultado com os card ficando
+  //centralizado ou around e etc, quero que venha como start ou seja do lado esquerdo para o direito
+  //quando for 4 resultados ai sim fica around
+
+  /*Quiser fazer com uma regra mesmo*/
+
+  const justifyResultCardClass =
+  filterDogs.length <= 3 
+  ? "justify-content-start"
+  : "justify-content-around";
+
+   const marginResultCardClass =
+  filterDogs.length <= 3 
+  ? "me-4 ms-4"
+  : "none";
+  
+
+  /*Quiser fazer com mais de uma regra exemplo abaixo*/
+ /* const justifyResultCardClass = filterDogs.length === 4
+  ? "justify-content-around"
+  : filterDogs.length > 4
+  ? "justify-content-between"
+  :"justify-content-center";
+*/
+
+/*--------------------------------------------------------------------- */
+
+
+/*Pega o que o usuario digitou no input para gente fazer o filter e tambem
+serve para quando a gente apagar o campo input de busca todo ele mostrar todos os cards
+lembrando de nao esquecer de chamar no input no onChange a função com nome abaixo
+handleInputChange */
+const handleInputChange = (e)=>{
+  const value = e.target.value;
+
+  setSearch(value);
+
+  if(value ===""){
+    setSearchDog("");
+  }
+}
+
+
+    
 
   return (
     <div>
@@ -129,28 +178,30 @@ const Dogs = () => {
 
 
 {/*Seach campode busca de cahorro input e botton*/}
-<input type='text' placeholder='Digite a raça do cachorro' value={search} onChange={(e) => setSearch(e.target.value)}/>
-<button onClick={handleSearch}>Buscar</button>
+<div className='col-12 d-flex ms-4 mt-3'>
+<div className='me-2'>
+<input className='inputSearch p-1' type='text' placeholder='Digite a raça do cachorro' value={search} onChange={handleInputChange}/>
+</div>
+<div className='ms-2'>
+<button className='button btn btn-info  btn-md'  onClick={handleSearch}>Buscar</button>
+</div>
+</div>
 {/*Seach campode busca de cahorro input e botton*/}
 
 
-<div className='d-flex flex-wrap justify-content-around mt-5 mb-5'>
-
-
-
-
+<div className={`d-flex flex-wrap ${justifyResultCardClass} mt-5 mb-5 button`}>
 
 
 {filterDogs.map(dog => (
 
-<div class="card" key={dog.name}>
+<div className={`card ${marginResultCardClass}`} key={dog.name}  >
     <p className='text-uppercase bg-white text-black dogTextadoptionTop mt-1'>Adote Adote Adote Adote Adote</p>
     <div className='borderAroundDogImg'>
-  <img src={dog.image} class="card-img-top teste" alt="..."/>
+  <img src={dog.image} className="card-img-top teste" alt="..."/>
   </div>
-  <div class="card-body">
+  <div className="card-body">
     <h5 className='dogName text-black fw-bolder fst-italic'>{dog.name}</h5>
-    <p class="dogText mb-2 p-2">{dog.breed} <span className='text-white'>|</span> {dog.age} <span className='text-white'>|</span> {dog.status} <span className='text-white'>|</span> {dog.description}</p>
+    <p className="dogText mb-2 p-2">{dog.breed} <span className='text-white'>|</span> {dog.age} <span className='text-white'>|</span> {dog.status} <span className='text-white'>|</span> {dog.description}</p>
   </div>
       <p className='text-uppercase bg-white text-black dogTextadoptionBottom'>Adote Adote Adote Adote Adote</p>
 
@@ -158,11 +209,9 @@ const Dogs = () => {
 
 
 
-))}
+))
 
-
-
-
+}
 
 </div>
 
